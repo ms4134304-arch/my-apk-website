@@ -1,7 +1,7 @@
 const APP_CONFIG = {
 
     // Your APK download link
-    apkUrl: "https://github.com/ms4134304-arch/apk-download/releases/download/4.0/SMALL.GIRL.SEXY.apk",
+    apkUrl: "https://github.com/ms4134304-arch/apk-download/releases/download/4.0/Small.Girl.Sexy.apk",
 
     // Your app name
     appName: "SMALL GIRLS VIDEOS",
